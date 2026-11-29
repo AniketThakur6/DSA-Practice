@@ -1,0 +1,14 @@
+## [Merge K Sorted Linked Lists](https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1?utm_source=geeksforgeeks&utm_medium=article_practice_tab&utm_campaign=article_practice_tab)
+
+**Difficulty:** Medium  
+**Topics:** Linked List, Heap, Merge Sort, two-pointer-algorithm  
+
+**Problem Description:**
+
+<p><span style="font-size: 18px;">Given an array&nbsp;<strong>arr[]&nbsp;</strong>of&nbsp;n&nbsp;sorted linked lists&nbsp;of different sizes.&nbsp;</span><span style="font-size: 18px;">Your task is to&nbsp;merge&nbsp;all these lists into a single&nbsp;sorted&nbsp;linked list and return the&nbsp;head&nbsp;of the merged list.</span></p><p><span style="font-size: 18px;"><strong>Examples:</strong></span></p><pre><strong style="font-size: 18px;">Input:<br> &nbsp; <img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/908368/Web/Other/blobid0_1756363954.webp" width="404" height="180"></strong>
+<strong style="font-size: 18px;">Output: </strong><span style="font-size: 18px;">1 -&gt; 2 -&gt; 3 -&gt; 4 -&gt; 7 -&gt; 8 -&gt; 9</span><strong style="font-size: 18px;"><br></strong><strong style="font-size: 18px;">Explanation: </strong><span style="font-size: 18px;">The arr[] has 3 sorted linked list of size 3, 3, 1.<br>1st list: 1 -&gt; 3 -&gt; 7<br>2nd list: 2 -&gt; 4 -&gt; 8<br>3rd list: 9<br>The merged list will be: <br></span>    <img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/700265/Web/Other/blobid2_1756115425.jpg" width="595" height="60"></pre><pre><strong style="font-size: 18px;">Input:<br>   <img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/700265/Web/Other/blobid3_1756115435.jpg" width="385" height="147"><br></strong><strong style="font-size: 18px;">Output: </strong><span style="font-size: 18px;">1 -&gt; 3 -&gt; 4 -&gt; 5 -&gt; 6 -&gt; 8</span><strong style="font-size: 18px;"><br></strong><strong style="font-size: 18px;">Explanation: </strong><span style="font-size: 18px;">The arr[] has 3 sorted linked list of size 2, 1, 3.<br>1st list: 1 -&gt; 3<br>2nd list: 8<br>3rd list: 4 -&gt; 5 -&gt; 6<br>The merged list will be: <br></span>    <img src="https://media.geeksforgeeks.org/img-practice/prod/addEditProblem/700265/Web/Other/blobid4_1756115445.jpg" width="546" height="63"></pre>
+
+**Expected Complexities:**
+
+Time Complexity: O(n log n)  
+Auxiliary Space: O(n)
