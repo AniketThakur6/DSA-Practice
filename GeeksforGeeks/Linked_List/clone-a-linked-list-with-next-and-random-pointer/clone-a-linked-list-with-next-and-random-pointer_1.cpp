@@ -1,0 +1,60 @@
+/* Structure of Linked List Node
+class Node {
+  public:
+    int data;
+    Node* next;
+    Node* random;
+
+    Node(int x) {
+        data = x;
+        next = random = nullptr;
+    }
+};*/
+
+class Solution {
+  public:
+  
+    Node* findRandomPtr(Node*curr1,Node* curr2,Node*x){
+        
+        if(x==NULL)
+        return NULL;
+        
+        while(curr1 != x){
+            curr1=curr1->next;
+            curr2=curr2->next;
+        }
+        
+        return curr2;
+    }
+  
+    Node* cloneLinkedList(Node* head) {
+        // code here
+        Node* headcopy = new Node(0);
+        Node* tailcopy=headcopy;
+        Node* temp=head;
+        
+        //clone without random pointer
+        while(temp){
+            tailcopy->next = new Node(temp->data);
+            tailcopy=tailcopy->next;
+            temp=temp->next;
+        }
+        
+        // remove dummy node
+        tailcopy = headcopy;
+        headcopy=headcopy->next;
+        delete tailcopy;
+        
+        // coping random pointer
+        temp=head;
+        tailcopy=headcopy;
+        
+        while(temp){
+            tailcopy->random = findRandomPtr(head,headcopy,temp->random);
+            tailcopy=tailcopy->next;
+            temp=temp->next;
+        }
+        
+        return headcopy;
+    }
+};
