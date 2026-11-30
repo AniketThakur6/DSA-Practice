@@ -102,6 +102,7 @@
 | [0344-reverse-string](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0344-reverse-string) |
 | [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
+| [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
 
 ## Bracket Sequences
 |  |
@@ -119,6 +120,7 @@
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1823-find-the-winner-of-the-circular-game) |
+| [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
 
 ## Linked List
 |  |
@@ -137,6 +139,7 @@
 | [0061-rotate-list](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0061-rotate-list) |
 | [0234-palindrome-linked-list](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0344-reverse-string) |
+| [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
 
 ## Stack
 |  |
@@ -144,6 +147,7 @@
 | [0234-palindrome-linked-list](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0234-palindrome-linked-list) |
 | [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
+| [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
 
 ## Greedy
 |  |
