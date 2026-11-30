@@ -101,12 +101,14 @@
 | [0022-generate-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0344-reverse-string) |
 | [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
 
 ## Bracket Sequences
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0022-generate-parentheses) |
 | [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
 
 ## Queue
 |  |
@@ -141,4 +143,10 @@
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0234-palindrome-linked-list) |
 | [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
+
+## Greedy
+|  |
+| ------- |
+| [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
 <!---LeetCode Topics End-->
