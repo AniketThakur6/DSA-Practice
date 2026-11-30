@@ -100,11 +100,13 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0022-generate-parentheses) |
 | [0344-reverse-string](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0344-reverse-string) |
+| [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
 
 ## Bracket Sequences
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0022-generate-parentheses) |
+| [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
 
 ## Queue
 |  |
@@ -138,4 +140,5 @@
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0234-palindrome-linked-list) |
+| [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
