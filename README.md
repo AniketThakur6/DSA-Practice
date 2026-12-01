@@ -13,6 +13,7 @@
 | [0047-permutations-ii](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0047-permutations-ii) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1823-find-the-winner-of-the-circular-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 
 ## Hash Table
 |  |
@@ -32,6 +33,7 @@
 | [0509-fibonacci-number](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0509-fibonacci-number) |
 | [0070-climbing-stairs](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0070-climbing-stairs) |
 | [0022-generate-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0022-generate-parentheses) |
+| [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 
 ## Recursion
 |  |
@@ -150,6 +152,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
 | [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 
 ## Greedy
 |  |
@@ -160,9 +163,15 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
+
+## Matrix
+|  |
+| ------- |
+| [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 <!---LeetCode Topics End-->
