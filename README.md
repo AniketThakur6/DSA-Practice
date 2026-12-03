@@ -14,6 +14,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1823-find-the-winner-of-the-circular-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
+| [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
 
 ## Hash Table
 |  |
@@ -118,12 +119,14 @@
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
 
 ## Simulation
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1823-find-the-winner-of-the-circular-game) |
 | [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
+| [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
 
 ## Linked List
 |  |
