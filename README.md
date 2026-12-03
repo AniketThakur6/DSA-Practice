@@ -121,6 +121,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
 | [0232-implement-queue-using-stacks](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0232-implement-queue-using-stacks) |
+| [0225-implement-stack-using-queues](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0225-implement-stack-using-queues) |
 
 ## Simulation
 |  |
@@ -158,6 +159,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 | [0232-implement-queue-using-stacks](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0232-implement-queue-using-stacks) |
+| [0225-implement-stack-using-queues](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0225-implement-stack-using-queues) |
 
 ## Greedy
 |  |
@@ -184,4 +186,5 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0232-implement-queue-using-stacks) |
+| [0225-implement-stack-using-queues](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
