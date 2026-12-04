@@ -16,6 +16,7 @@
 | [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 | [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 
 ## Hash Table
 |  |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0078-subsets) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 
 ## String
 |  |
@@ -125,6 +127,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0232-implement-queue-using-stacks) |
 | [0225-implement-stack-using-queues](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0225-implement-stack-using-queues) |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 
 ## Simulation
 |  |
@@ -196,9 +199,20 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 
 ## Monotonic Queue
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
+
+## Prefix Sum
+|  |
+| ------- |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
+
+## Brute-Force Search
+|  |
+| ------- |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 <!---LeetCode Topics End-->
