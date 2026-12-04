@@ -15,6 +15,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 | [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
+| [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 
 ## Hash Table
 |  |
@@ -65,6 +66,7 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0912-sort-an-array) |
+| [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 
 ## Merge Sort
 |  |
@@ -122,6 +124,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
 | [0232-implement-queue-using-stacks](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0232-implement-queue-using-stacks) |
 | [0225-implement-stack-using-queues](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0225-implement-stack-using-queues) |
+| [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 
 ## Simulation
 |  |
@@ -176,6 +179,7 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 
 ## Matrix
 |  |
@@ -187,4 +191,14 @@
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0232-implement-queue-using-stacks) |
 | [0225-implement-stack-using-queues](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0225-implement-stack-using-queues) |
+
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
+
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
