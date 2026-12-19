@@ -17,6 +17,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 
 ## Hash Table
 |  |
@@ -166,6 +167,7 @@
 | [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
 | [0232-implement-queue-using-stacks](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0232-implement-queue-using-stacks) |
 | [0225-implement-stack-using-queues](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0225-implement-stack-using-queues) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 
 ## Greedy
 |  |
@@ -177,6 +179,7 @@
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 
 ## Range Minimum/Maximum Query
 |  |
@@ -220,6 +223,7 @@
 |  |
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 
 ## Depth-First Search
 |  |
@@ -235,9 +239,11 @@
 |  |
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 
 ## Binary Tree
 |  |
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 <!---LeetCode Topics End-->
