@@ -215,4 +215,29 @@
 |  |
 | ------- |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
+
+## Tree
+|  |
+| ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+
+## Depth-First Search
+|  |
+| ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+
+## Breadth-First Search
+|  |
+| ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+
+## Binary Search Tree
+|  |
+| ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+
+## Binary Tree
+|  |
+| ------- |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
 <!---LeetCode Topics End-->
