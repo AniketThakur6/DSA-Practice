@@ -38,6 +38,7 @@
 | [0070-climbing-stairs](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0070-climbing-stairs) |
 | [0022-generate-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0022-generate-parentheses) |
 | [0085-maximal-rectangle](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0085-maximal-rectangle) |
+| [1373-maximum-sum-bst-in-binary-tree](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1373-maximum-sum-bst-in-binary-tree) |
 
 ## Recursion
 |  |
@@ -224,11 +225,13 @@
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1373-maximum-sum-bst-in-binary-tree](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1373-maximum-sum-bst-in-binary-tree) |
 
 ## Depth-First Search
 |  |
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
+| [1373-maximum-sum-bst-in-binary-tree](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1373-maximum-sum-bst-in-binary-tree) |
 
 ## Breadth-First Search
 |  |
@@ -240,10 +243,17 @@
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1373-maximum-sum-bst-in-binary-tree](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1373-maximum-sum-bst-in-binary-tree) |
 
 ## Binary Tree
 |  |
 | ------- |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1373-maximum-sum-bst-in-binary-tree](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1373-maximum-sum-bst-in-binary-tree) |
+
+## DP on Trees
+|  |
+| ------- |
+| [1373-maximum-sum-bst-in-binary-tree](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1373-maximum-sum-bst-in-binary-tree) |
 <!---LeetCode Topics End-->
