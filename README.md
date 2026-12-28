@@ -18,6 +18,7 @@
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
 
 ## Hash Table
 |  |
@@ -70,6 +71,7 @@
 | ------- |
 | [0912-sort-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0912-sort-an-array) |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
+| [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
 
 ## Merge Sort
 |  |
