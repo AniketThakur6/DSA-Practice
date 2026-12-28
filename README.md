@@ -19,6 +19,7 @@
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
 
 ## Hash Table
 |  |
@@ -72,6 +73,7 @@
 | [0912-sort-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0912-sort-an-array) |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 | [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
 
 ## Merge Sort
 |  |
@@ -139,6 +141,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1823-find-the-winner-of-the-circular-game) |
 | [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
 | [2073-time-needed-to-buy-tickets](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2073-time-needed-to-buy-tickets) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
 
 ## Linked List
 |  |
