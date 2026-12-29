@@ -1,0 +1,13 @@
+## [Sum Between k1'th and k2'th Smallest](https://www.geeksforgeeks.org/problems/sum-of-elements-between-k1th-and-k2th-smallest-elements3133/1?page=1&difficulty%5B%5D=0&category%5B%5D=Heap&sortBy=submissions)
+
+**Difficulty:** Easy  
+**Topics:** Arrays, Sorting, Heap, Next Problem:Maximum Diamonds→  
+
+**Problem Description:**
+
+<p><span style="font-size: 14pt;">Given an array <strong>arr[]</strong> of positive integers and two integers <strong>k1</strong> and <strong>k2</strong>, find the sum of all array elements whose values lie between the k1-th smallest and the k2-th smallest (both k1th and k2th smallest are not included) of the array.</span></p><p><span style="font-size: 14pt;"><strong>Examples :</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; white-space: normal;">20, 8, 22, 4, 12, 10, 14], k1 = 3, k2 = 6</span></span><br><span style="font-size: 14pt;"><strong>Output: </strong>26</span><br><span style="font-size: 14pt;"><strong>Explanation: </strong>3rd smallest is 10 and 6th smallest is 20. Sum of all between k1-th and k2-th is 12 + 14 = 26.</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; white-space: normal;">1, 2, 3, 4, 5], k1 = 1, k2 = 5</span></span><br><span style="font-size: 14pt;"><strong>Output: </strong>9</span><br><span style="font-size: 14pt;"><strong>Explanation: </strong>1st smallest is 1 and 5th smallest is 5. Sum of all between k1-th and k2-th is 2 + 3 + 4 = 9.</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [5, 6, 7<span style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; white-space: normal;">], k1 = 2, k2 = 3</span></span><br><span style="font-size: 14pt;"><strong>Output: </strong>0</span><br><span style="font-size: 14pt;"><strong>Explanation: </strong>The 2nd smallest is 6 and the 3rd smallest is 7. Since there are no strictly between 6 and 7, the required sum is 0.<br></span></pre>
+
+**Expected Complexities:**
+
+Time Complexity: O(n log k2 )  
+Auxiliary Space: O(k2)
