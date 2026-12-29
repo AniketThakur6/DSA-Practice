@@ -20,6 +20,7 @@
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
+| [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
 
 ## Hash Table
 |  |
@@ -60,12 +61,14 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0912-sort-an-array) |
+| [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
 
 ## Sorting
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0912-sort-an-array) |
 | [0047-permutations-ii](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0047-permutations-ii) |
+| [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
 
 ## Heap (Priority Queue)
 |  |
@@ -74,6 +77,7 @@
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 | [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
+| [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
 
 ## Merge Sort
 |  |
@@ -261,4 +265,9 @@
 |  |
 | ------- |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1373-maximum-sum-bst-in-binary-tree) |
+
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
