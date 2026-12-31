@@ -21,11 +21,13 @@
 | [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0001-two-sum) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 
 ## Math
 |  |
@@ -69,6 +71,7 @@
 | [0912-sort-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0912-sort-an-array) |
 | [0047-permutations-ii](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0047-permutations-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 
 ## Heap (Priority Queue)
 |  |
@@ -78,6 +81,7 @@
 | [1046-last-stone-weight](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 
 ## Merge Sort
 |  |
@@ -183,6 +187,7 @@
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 
 ## Monotonic Stack
 |  |
@@ -213,6 +218,7 @@
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
+| [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 
 ## Monotonic Queue
 |  |
