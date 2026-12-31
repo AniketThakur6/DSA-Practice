@@ -22,6 +22,7 @@
 | [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
+| [1354-construct-target-array-with-multiple-sums](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1354-construct-target-array-with-multiple-sums) |
 
 ## Hash Table
 |  |
@@ -82,6 +83,7 @@
 | [2558-take-gifts-from-the-richest-pile](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2558-take-gifts-from-the-richest-pile) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
+| [1354-construct-target-array-with-multiple-sums](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1354-construct-target-array-with-multiple-sums) |
 
 ## Merge Sort
 |  |
