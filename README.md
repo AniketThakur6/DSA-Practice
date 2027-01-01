@@ -24,6 +24,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1354-construct-target-array-with-multiple-sums) |
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 
 ## Hash Table
 |  |
@@ -31,6 +32,7 @@
 | [0001-two-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0001-two-sum) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 
 ## Math
 |  |
@@ -234,6 +236,7 @@
 | ------- |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 
 ## Brute-Force Search
 |  |
