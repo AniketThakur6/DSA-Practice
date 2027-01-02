@@ -35,6 +35,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
+| [0076-minimum-window-substring](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0076-minimum-window-substring) |
 
 ## Math
 |  |
@@ -133,6 +134,7 @@
 | [0020-valid-parentheses](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0020-valid-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0921-minimum-add-to-make-parentheses-valid) |
 | [0844-backspace-string-compare](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0844-backspace-string-compare) |
+| [0076-minimum-window-substring](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0076-minimum-window-substring) |
 
 ## Bracket Sequences
 |  |
@@ -229,6 +231,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
+| [0076-minimum-window-substring](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0076-minimum-window-substring) |
 
 ## Monotonic Queue
 |  |
