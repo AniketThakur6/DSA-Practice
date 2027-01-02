@@ -27,6 +27,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
+| [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 
 ## Hash Table
 |  |
@@ -232,6 +233,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
 | [0076-minimum-window-substring](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0076-minimum-window-substring) |
+| [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 
 ## Monotonic Queue
 |  |
@@ -246,6 +248,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
+| [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 
 ## Brute-Force Search
 |  |
@@ -299,4 +302,5 @@
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
+| [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
