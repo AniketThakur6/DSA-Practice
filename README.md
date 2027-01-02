@@ -29,6 +29,7 @@
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
 | [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 
 ## Hash Table
 |  |
@@ -237,6 +238,7 @@
 | [0076-minimum-window-substring](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 
 ## Monotonic Queue
 |  |
