@@ -30,6 +30,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
+| [0992-subarrays-with-k-different-integers](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0992-subarrays-with-k-different-integers) |
 
 ## Hash Table
 |  |
@@ -40,6 +41,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 | [0076-minimum-window-substring](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0076-minimum-window-substring) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [0992-subarrays-with-k-different-integers](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0992-subarrays-with-k-different-integers) |
 
 ## Math
 |  |
@@ -239,6 +241,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
+| [0992-subarrays-with-k-different-integers](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0992-subarrays-with-k-different-integers) |
 
 ## Monotonic Queue
 |  |
@@ -308,4 +311,9 @@
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
 | [0209-minimum-size-subarray-sum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0209-minimum-size-subarray-sum) |
+
+## Counting
+|  |
+| ------- |
+| [0992-subarrays-with-k-different-integers](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0992-subarrays-with-k-different-integers) |
 <!---LeetCode Topics End-->
