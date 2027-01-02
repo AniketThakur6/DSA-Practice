@@ -26,6 +26,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
 
 ## Hash Table
 |  |
@@ -227,6 +228,7 @@
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
 
 ## Monotonic Queue
 |  |
@@ -240,6 +242,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
 
 ## Brute-Force Search
 |  |
@@ -292,4 +295,5 @@
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/2302-count-subarrays-with-score-less-than-k) |
 <!---LeetCode Topics End-->
