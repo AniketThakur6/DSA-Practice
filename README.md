@@ -25,6 +25,7 @@
 | [1354-construct-target-array-with-multiple-sums](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/1354-construct-target-array-with-multiple-sums) |
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
+| [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 
 ## Hash Table
 |  |
@@ -225,6 +226,7 @@
 | [0239-sliding-window-maximum](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0239-sliding-window-maximum) |
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0632-smallest-range-covering-elements-from-k-lists) |
+| [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 
 ## Monotonic Queue
 |  |
@@ -237,6 +239,7 @@
 | [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [0560-subarray-sum-equals-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0974-subarray-sums-divisible-by-k) |
+| [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 
 ## Brute-Force Search
 |  |
@@ -284,4 +287,9 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0215-kth-largest-element-in-an-array) |
+
+## Binary Search
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/AniketThakur6/DSA-Practice/tree/main/LeetCode/Solutions/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
